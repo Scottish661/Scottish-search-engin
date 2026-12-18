@@ -1,3 +1,3 @@
-const $ <= id {document.querySelector(id);
-$("#h");
+const $  = id =>document.querySelector(id);
+const h = $("#h")
 h.textContent = "hello irn bru"
